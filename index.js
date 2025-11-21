@@ -4,7 +4,7 @@ const app = express();
 const PORT = 3000;
 
 app.get("/", (req, res) => {
-    res.send("Hello from Git + Docker Integration!");
+    res.send("Doing program 4, Git + Docker Integration");
 });
 
 app.listen(PORT, () => {
